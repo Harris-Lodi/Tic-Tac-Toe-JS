@@ -1,0 +1,127 @@
+body {
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #483d8b; /* Dark slate blue base */
+    background-image: linear-gradient(rgba(255,255,255,.05) 2px, transparent 2px),
+                      linear-gradient(90deg, rgba(255,255,255,.05) 2px, transparent 2px);
+    background-size: 50px 50px;
+    color: #ffd700; /* Gold text */
+}
+
+h1 {
+    color: #ffd700;
+    margin-bottom: 20px;
+    text-shadow: 1px 1px 2px #000;
+}
+
+.main-container {
+    display: flex;
+    align-items: flex-start;
+    gap: 40px;
+}
+
+#board {
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    grid-gap: 10px;
+    background: linear-gradient(to bottom right, #6a5acd, #483d8b);
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.cell {
+    width: 100px;
+    height: 100px;
+    border: 2px solid #b8860b; /* Dark gold border */
+    border-radius: 5px;
+    font-size: 3.5em;
+    text-align: center;
+    line-height: 100px;
+    cursor: pointer;
+    background-color: #6a5acd;
+    transition: background-color 0.3s;
+}
+
+.cell:hover {
+    background-color: #180F1C;
+}
+
+.cell.X {
+    background: linear-gradient(135deg, #1D4147, #326D78, #52BED1, #1BC1DE);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: bold;
+}
+
+.cell.O {
+    background: linear-gradient(135deg, #ffd700, #f0e68c, #ffd700, #b8860b);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: bold;
+}
+
+#status-banner, #scoreboard {
+    width: 250px;
+    padding: 15px;
+    background: linear-gradient(to bottom right, #6a5acd, #483d8b);
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+#status-banner h2, #scoreboard h2 {
+    margin-bottom: 15px;
+    color: #ffd700;
+    text-shadow: 1px 1px 2px #000;
+}
+
+#status-message {
+    font-size: 1.2em;
+    color: #ffd700;
+    min-height: 50px;
+}
+
+.score-container {
+    display: flex;
+    justify-content: space-around;
+}
+
+.player-score h3 {
+    color: #ffd700;
+    margin-bottom: 10px;
+}
+
+.player-score ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.player-score ul li {
+    background-color: #483d8b;
+    padding: 5px;
+    margin-bottom: 5px;
+    border-radius: 3px;
+    text-align: center;
+    color: #ffd700;
+}
+
+#reset {
+    margin-top: 20px;
+    background: linear-gradient(to right, #ffd700, #b8860b);
+    color: #483d8b;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1em;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+#reset:hover {
+    background: linear-gradient(to right, #b8860b, #daa520);
+}
